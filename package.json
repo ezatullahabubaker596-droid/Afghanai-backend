@@ -1,0 +1,20 @@
+{
+  "name": "afghanai-backend",
+  "version": "0.1.0",
+  "description": "AfghanAI Cloud Backend - Smart Router + Automatic Failover for free AI providers",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
